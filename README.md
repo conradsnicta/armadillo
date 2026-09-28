@@ -3,11 +3,11 @@
 &nbsp;
 [![number of downloads](https://img.shields.io/sourceforge/dt/arma.svg)](http://arma.sourceforge.net/download.html)
 
-* [Source code repo](https://gitlab.com/conradsnicta/armadillo-code) (GitLab)
+* [Source code repo](https://gitlab.com/armadillo-lib/armadillo-code)
 
-* [Download](https://arma.sourceforge.net/download.html) latest version
+* [Downloads](https://arma.sourceforge.net/download.html)
 
-* [Documentation](https://arma.sourceforge.net/docs.html) (with code examples)
+* [Documentation](https://arma.sourceforge.net/docs.html)
 
 * [Bug reports and frequently asked questions](https://arma.sourceforge.net/faq.html)
 
@@ -26,13 +26,12 @@
 # Features
 
 * Easy to use
-* Many MATLAB like functions
-* Efficient classes for vectors, matrices, cubes (3rd order tensors) and fields
-* Fast singular value decomposition (SVD), eigen decomposition, QR, LU, Cholesky, FFT
-* Statistical modelling using Gaussian Mixture Models (GMM)
-* Clustering using K-means and Expectation Maximisation
-* Automatic vectorisation of expressions (SIMD)
+* Provide MATLAB-like functions directly in C++
+* Efficient classes for vectors, matrices, cubes (quasi-3rd order tensors)
 * Contiguous and non-contiguous submatrices
+* Singular value decomposition (SVD), eigen decomposition, QR, LU, Cholesky, FFT
+* Many statistical functions
+* Automatic vectorisation of expressions (SIMD)
 * Automatically combines several operations into one
 * Useful for prototyping directly in C++
 * Useful for conversion of research code into production environments
@@ -48,9 +47,9 @@
 ---
 
 # Related Projects
-- [ensmallen](https://ensmallen.org) - fast non-linear numerical optimisation library
 - [mlpack](https://mlpack.org) - extensive library of machine learning algorithms
-- [Bandicoot](https://coot.sourceforge.io) - C++ library for fast GPU linear algebra and scientific computing
-- [CARMA](https://github.com/RUrlus/carma) - bidirectional interface between Python and Armadillo
+- [ensmallen](https://ensmallen.org) - fast non-linear numerical optimisation library
+- [CARMA](https://github.com/RUrlus/carma) - bidirectional interface between Python/NumPy and Armadillo
+- [Bandicoot](https://coot.sourceforge.io) - C++ library providing Armadillo-like API on GPUs
 <!-- - [PyArmadillo](https://pyarma.sourceforge.io) - linear algebra library for Python with Matlab-like syntax --> <!--([repo](https://gitlab.com/jason-rumengan/pyarma/))-->
 
