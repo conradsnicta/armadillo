@@ -3,7 +3,7 @@
 &nbsp;
 [![number of downloads](https://img.shields.io/sourceforge/dt/arma.svg)](http://arma.sourceforge.net/download.html)
 
-* [Downloads](https://arma.sourceforge.net/download.html)
+* [Releases](https://arma.sourceforge.net/download.html)
 
 * [Documentation](https://arma.sourceforge.net/docs.html)
 
