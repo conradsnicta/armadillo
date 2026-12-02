@@ -3,8 +3,6 @@
 &nbsp;
 [![number of downloads](https://img.shields.io/sourceforge/dt/arma.svg)](http://arma.sourceforge.net/download.html)
 
-* [Source code repo](https://gitlab.com/armadillo-lib/armadillo-code)
-
 * [Downloads](https://arma.sourceforge.net/download.html)
 
 * [Documentation](https://arma.sourceforge.net/docs.html)
